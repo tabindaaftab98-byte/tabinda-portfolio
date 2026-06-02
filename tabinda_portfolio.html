@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tabinda Aftab | HR & Career Services Lead | Gender Specialist</title>
+<meta name="description" content="Tabinda Aftab — HR Manager, Career Services Lead, Gender Specialist, Researcher & Women Empowerment Advocate based in Karachi, Pakistan.">
+<meta property="og:title" content="Tabinda Aftab | Portfolio">
+<meta property="og:description" content="HR & Career Services Lead | Talent Development | AI-Driven Industry Advocate">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --red:#D62828;--dark-red:#9B111E;--white:#FFFFFF;
+  --light:#F8F9FA;--soft:#FAFAFA;--text:#1a1a1a;--muted:#6b7280;
+  --border:#e5e7eb;--card:#ffffff;
+}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'DM Sans',sans-serif;color:var(--text);background:var(--soft);overflow-x:hidden;cursor:none}
+
+/* CUSTOM CURSOR */
+.cursor{position:fixed;width:10px;height:10px;background:var(--red);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:transform 0.1s ease}
+.cursor-ring{position:fixed;width:36px;height:36px;border:1.5px solid var(--red);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:all 0.15s ease;opacity:0.5}
+
+/* SCROLL PROGRESS */
+.scroll-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--red),var(--dark-red));z-index:1000;width:0%;transition:width 0.1s}
+
+/* NAV */
+nav{position:fixed;top:0;width:100%;z-index:900;padding:1.2rem 5%;display:flex;justify-content:space-between;align-items:center;transition:all 0.4s ease;background:transparent}
+nav.scrolled{background:rgba(255,255,255,0.95);backdrop-filter:blur(12px);box-shadow:0 1px 20px rgba(0,0,0,0.08)}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:600;color:var(--red);letter-spacing:-0.02em}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{text-decoration:none;color:var(--text);font-size:0.85rem;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;position:relative;transition:color 0.3s}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1.5px;background:var(--red);transition:width 0.3s}
+.nav-links a:hover{color:var(--red)}
+.nav-links a:hover::after{width:100%}
+.nav-toggle{display:none;flex-direction:column;gap:5px;cursor:none;background:none;border:none}
+.nav-toggle span{width:24px;height:1.5px;background:var(--text);transition:all 0.3s;display:block}
+
+/* HERO */
+#hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;background:var(--white)}
+.hero-bg{position:absolute;inset:0;overflow:hidden}
+.hero-circle{position:absolute;border-radius:50%;opacity:0.06}
+.hero-circle-1{width:600px;height:600px;background:var(--red);right:-150px;top:-150px;animation:pulse 6s ease-in-out infinite}
+.hero-circle-2{width:400px;height:400px;background:var(--dark-red);right:100px;top:200px;animation:pulse 8s ease-in-out infinite 2s}
+.hero-circle-3{width:200px;height:200px;background:var(--red);left:10%;bottom:10%;animation:pulse 5s ease-in-out infinite 1s}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+.hero-content{position:relative;z-index:2;padding:0 8%;max-width:1250px;margin:0 auto;width:100%;display:grid;grid-template-columns:1.1fr 0.9fr;gap:3rem;align-items:center}.hero-photo-wrap{display:flex;justify-content:center;opacity:0;animation:fadeUp 0.8s 0.8s forwards}.hero-photo{width:min(420px,100%);border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,0.18);object-fit:cover;border:4px solid rgba(255,255,255,0.9)}
+.hero-tag{display:inline-block;background:rgba(214,40,40,0.08);color:var(--red);font-size:0.75rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;padding:0.4rem 1rem;border-radius:2rem;margin-bottom:1.5rem;border:1px solid rgba(214,40,40,0.2);opacity:0;animation:fadeUp 0.8s 0.3s forwards}
+.hero-name{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,8vw,6.5rem);line-height:1;font-weight:300;color:var(--text);margin-bottom:0.5rem;opacity:0;animation:fadeUp 0.8s 0.5s forwards}
+.hero-name span{color:var(--red);font-weight:600}
+.hero-title{font-size:clamp(0.95rem,2vw,1.2rem);color:var(--muted);font-weight:300;margin-bottom:2.5rem;line-height:1.6;max-width:550px;opacity:0;animation:fadeUp 0.8s 0.7s forwards}
+#typed-text{color:var(--red);font-weight:500}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:1rem;opacity:0;animation:fadeUp 0.8s 0.9s forwards}
+.btn-primary{background:var(--red);color:white;padding:0.85rem 2rem;border:none;font-family:'DM Sans',sans-serif;font-size:0.9rem;font-weight:500;letter-spacing:0.05em;cursor:none;transition:all 0.3s;text-decoration:none;display:inline-block}
+.btn-primary:hover{background:var(--dark-red);transform:translateY(-2px);box-shadow:0 8px 25px rgba(214,40,40,0.3)}
+.btn-outline{background:transparent;color:var(--text);padding:0.85rem 2rem;border:1.5px solid var(--border);font-family:'DM Sans',sans-serif;font-size:0.9rem;font-weight:500;letter-spacing:0.05em;cursor:none;transition:all 0.3s;text-decoration:none;display:inline-block}
+.btn-outline:hover{border-color:var(--red);color:var(--red);transform:translateY(-2px)}
+.hero-stats{position:absolute;bottom:3rem;right:8%;display:flex;gap:3rem;opacity:0;animation:fadeUp 0.8s 1.1s forwards}
+.stat-item{text-align:right}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:600;color:var(--red);line-height:1}
+.stat-label{font-size:0.7rem;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+
+/* SECTIONS */
+section{padding:6rem 8%}
+.section-label{font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--red);font-weight:500;margin-bottom:0.75rem}
+.section-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,5vw,3.5rem);font-weight:300;line-height:1.15;margin-bottom:1rem}
+.section-title em{font-style:italic;color:var(--red)}
+.section-line{width:3rem;height:2px;background:var(--red);margin-bottom:3rem}
+
+/* ABOUT */
+#about{background:var(--white)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.about-image-wrap{position:relative}
+.about-img-placeholder{width:100%;aspect-ratio:3/4;background:linear-gradient(135deg,#f0f0f0,#e0e0e0);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;color:#aaa;font-size:0.85rem;position:relative;overflow:hidden}
+.about-img-placeholder::before{content:'';position:absolute;bottom:0;left:0;right:0;height:40%;background:linear-gradient(transparent,rgba(214,40,40,0.08))}
+.img-icon{width:64px;height:64px;border:2px dashed #ccc;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.about-badge{position:absolute;bottom:-1rem;right:-1rem;background:var(--red);color:white;padding:1rem 1.5rem;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em}
+.about-text p{color:var(--muted);line-height:1.9;margin-bottom:1.5rem;font-size:0.95rem}
+.about-values{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
+.value-chip{padding:0.6rem 1rem;border:1px solid var(--border);font-size:0.8rem;color:var(--muted);transition:all 0.3s}
+.value-chip:hover{border-color:var(--red);color:var(--red);background:rgba(214,40,40,0.04)}
+
+/* EXPERIENCE */
+#experience{background:var(--soft)}
+.timeline{position:relative;padding-left:2rem}
+.timeline::before{content:'';position:absolute;left:0;top:0;bottom:0;width:1px;background:linear-gradient(to bottom,transparent,var(--red),transparent)}
+.tl-item{position:relative;padding:0 0 3rem 3rem;opacity:0;transform:translateX(-20px);transition:all 0.6s ease}
+.tl-item.visible{opacity:1;transform:translateX(0)}
+.tl-dot{position:absolute;left:-0.5rem;top:0.4rem;width:1rem;height:1rem;border-radius:50%;background:var(--white);border:2px solid var(--red);transition:all 0.3s}
+.tl-item:hover .tl-dot{background:var(--red);transform:scale(1.3)}
+.tl-meta{display:flex;align-items:center;gap:1rem;margin-bottom:0.5rem;flex-wrap:wrap}
+.tl-org{font-size:0.75rem;color:var(--red);font-weight:500;text-transform:uppercase;letter-spacing:0.1em}
+.tl-date{font-size:0.75rem;color:var(--muted);background:var(--light);padding:0.2rem 0.6rem}
+.tl-role{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:600;margin-bottom:0.75rem}
+.tl-desc{font-size:0.88rem;color:var(--muted);line-height:1.8}
+.tl-tags{display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:1rem}
+.tl-tag{font-size:0.72rem;padding:0.25rem 0.65rem;border:1px solid var(--border);color:var(--muted)}
+
+/* SKILLS */
+#skills{background:var(--white)}
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem}
+.skill-card{padding:2rem;border:1px solid var(--border);background:var(--card);transition:all 0.4s;opacity:0;transform:translateY(20px)}
+.skill-card.visible{opacity:1;transform:translateY(0)}
+.skill-card:hover{border-color:var(--red);box-shadow:0 8px 40px rgba(214,40,40,0.08);transform:translateY(-4px)}
+.skill-card-title{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:600;margin-bottom:1.5rem;padding-bottom:0.75rem;border-bottom:1px solid var(--border)}
+.skill-bar-wrap{margin-bottom:1rem}
+.skill-name{display:flex;justify-content:space-between;font-size:0.8rem;margin-bottom:0.4rem;color:var(--muted)}
+.skill-bar{height:3px;background:var(--light);border-radius:2px;overflow:hidden}
+.skill-fill{height:100%;background:linear-gradient(90deg,var(--red),var(--dark-red));border-radius:2px;width:0%;transition:width 1.2s cubic-bezier(0.4,0,0.2,1)}
+
+/* EDUCATION */
+#education{background:var(--soft)}
+.edu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem}
+.edu-card{padding:2.5rem;background:var(--white);border:1px solid var(--border);position:relative;overflow:hidden;opacity:0;transform:translateY(25px);transition:all 0.5s}
+.edu-card.visible{opacity:1;transform:translateY(0)}
+.edu-card::before{content:'';position:absolute;top:0;left:0;width:3px;height:0;background:var(--red);transition:height 0.5s}
+.edu-card.visible::before{height:100%}
+.edu-card:hover{box-shadow:0 12px 40px rgba(0,0,0,0.08)}
+.edu-year{font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--red);margin-bottom:0.5rem}
+.edu-degree{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:600;margin-bottom:0.3rem}
+.edu-inst{font-size:0.85rem;color:var(--muted);margin-bottom:1rem}
+.edu-cgpa{display:inline-block;background:rgba(214,40,40,0.08);color:var(--red);font-size:0.75rem;padding:0.3rem 0.75rem;border-radius:2rem;font-weight:500}
+.edu-courses{margin-top:1.2rem;padding-top:1.2rem;border-top:1px solid var(--border)}
+.edu-courses-title{font-size:0.72rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--muted);margin-bottom:0.75rem}
+.course-list{list-style:none;display:flex;flex-wrap:wrap;gap:0.4rem}
+.course-list li{font-size:0.72rem;padding:0.2rem 0.5rem;background:var(--light);color:var(--muted)}
+
+/* PUBLICATIONS */
+#publications{background:var(--white)}
+.pub-list{display:flex;flex-direction:column;gap:1.5rem}
+.pub-card{padding:2rem;border:1px solid var(--border);display:flex;gap:2rem;align-items:flex-start;transition:all 0.4s;opacity:0;transform:translateX(-15px)}
+.pub-card.visible{opacity:1;transform:translateX(0)}
+.pub-card:hover{border-color:var(--red);background:rgba(214,40,40,0.02)}
+.pub-num{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:300;color:rgba(214,40,40,0.15);line-height:1;flex-shrink:0;width:3rem}
+.pub-content{flex:1}
+.pub-year{font-size:0.72rem;color:var(--red);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.4rem}
+.pub-title{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:600;margin-bottom:0.5rem}
+.pub-desc{font-size:0.85rem;color:var(--muted);line-height:1.7}
+
+/* CERTIFICATIONS & AWARDS */
+#awards{background:var(--soft)}
+.awards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem}
+.award-card{padding:1.75rem;background:var(--white);border:1px solid var(--border);position:relative;overflow:hidden;opacity:0;transform:scale(0.95);transition:all 0.5s}
+.award-card.visible{opacity:1;transform:scale(1)}
+.award-card:hover{border-color:var(--red);transform:translateY(-4px);box-shadow:0 8px 30px rgba(214,40,40,0.1)}
+.award-icon{width:2.5rem;height:2.5rem;background:rgba(214,40,40,0.08);border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:1rem;font-size:1rem}
+.award-title{font-weight:500;font-size:0.92rem;margin-bottom:0.3rem}
+.award-org{font-size:0.78rem;color:var(--muted)}
+
+/* LANGUAGES */
+#languages{background:var(--white)}
+.lang-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:2rem;max-width:700px}
+.lang-item{text-align:center;opacity:0;transform:translateY(20px);transition:all 0.5s}
+.lang-item.visible{opacity:1;transform:translateY(0)}
+.lang-circle{width:100px;height:100px;margin:0 auto 1rem;position:relative}
+.lang-circle svg{transform:rotate(-90deg)}
+.lang-circle circle{fill:none;stroke-width:4}
+.lang-circle .bg{stroke:var(--light)}
+.lang-circle .fill{stroke:var(--red);stroke-dasharray:283;stroke-dashoffset:283;transition:stroke-dashoffset 1.5s cubic-bezier(0.4,0,0.2,1);stroke-linecap:round}
+.lang-percent{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:600;color:var(--red)}
+.lang-name{font-weight:500;font-size:0.9rem}
+.lang-level{font-size:0.75rem;color:var(--muted)}
+
+/* IMPACT */
+#impact{background:var(--soft)}
+.impact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem}
+.impact-card{padding:2rem;background:var(--white);border:1px solid var(--border);text-align:center;opacity:0;transform:translateY(20px);transition:all 0.5s}
+.impact-card.visible{opacity:1;transform:translateY(0)}
+.impact-card:hover{border-color:var(--red);transform:translateY(-4px)}
+.counter{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:600;color:var(--red);line-height:1;margin-bottom:0.5rem}
+.counter-label{font-size:0.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em}
+
+/* INTERNATIONAL */
+#international{background:var(--white)}
+.intl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+.intl-card{padding:1.75rem;border:1px solid var(--border);background:var(--card);transition:all 0.4s;opacity:0;transform:translateY(20px)}
+.intl-card.visible{opacity:1;transform:translateY(0)}
+.intl-card:hover{border-color:var(--red);transform:translateY(-4px);box-shadow:0 8px 30px rgba(214,40,40,0.08)}
+.intl-date{font-size:0.72rem;color:var(--red);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.5rem}
+.intl-title{font-weight:500;font-size:0.92rem;margin-bottom:0.5rem;line-height:1.5}
+.intl-country{font-size:0.8rem;color:var(--muted)}
+
+/* CONTACT */
+#contact{background:var(--dark-red);color:white;text-align:center}
+#contact .section-label{color:rgba(255,255,255,0.6)}
+#contact .section-title{color:white}
+#contact .section-title em{color:rgba(255,255,255,0.7)}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem;margin:3rem 0;max-width:700px;margin-left:auto;margin-right:auto}
+.contact-item{padding:1.5rem;border:1px solid rgba(255,255,255,0.15);background:rgba(255,255,255,0.06);transition:all 0.3s}
+.contact-item:hover{background:rgba(255,255,255,0.12);border-color:rgba(255,255,255,0.3)}
+.contact-icon{font-size:1.5rem;margin-bottom:0.75rem}
+.contact-label{font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;opacity:0.6;margin-bottom:0.3rem}
+.contact-value{font-size:0.88rem;word-break:break-all}
+.contact-value a{color:white;text-decoration:none;opacity:0.9}
+.contact-form{max-width:600px;margin:3rem auto 0;text-align:left}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+.form-group{display:flex;flex-direction:column;gap:0.5rem;margin-bottom:1rem}
+.form-group label{font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;opacity:0.7}
+.form-group input,.form-group textarea{background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.2);color:white;padding:0.85rem 1rem;font-family:'DM Sans',sans-serif;font-size:0.9rem;outline:none;transition:border 0.3s;resize:vertical}
+.form-group input::placeholder,.form-group textarea::placeholder{color:rgba(255,255,255,0.4)}
+.form-group input:focus,.form-group textarea:focus{border-color:rgba(255,255,255,0.5)}
+.btn-white{background:white;color:var(--dark-red);padding:0.9rem 2.5rem;border:none;font-family:'DM Sans',sans-serif;font-size:0.9rem;font-weight:500;cursor:none;transition:all 0.3s;letter-spacing:0.05em}
+.btn-white:hover{background:var(--light);transform:translateY(-2px)}
+
+/* FOOTER */
+footer{background:#0a0a0a;color:rgba(255,255,255,0.5);text-align:center;padding:2rem 8%;font-size:0.8rem}
+footer a{color:var(--red);text-decoration:none}
+.back-top{position:fixed;bottom:2rem;right:2rem;width:44px;height:44px;background:var(--red);color:white;border:none;cursor:none;font-size:1.1rem;display:flex;align-items:center;justify-content:center;opacity:0;transition:all 0.3s;z-index:800}
+.back-top.show{opacity:1}
+.back-top:hover{background:var(--dark-red);transform:translateY(-3px)}
+
+/* FLOATING CONTACT */
+.float-contact{position:fixed;left:2rem;bottom:2rem;z-index:800;writing-mode:vertical-rl;font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:0.75rem;opacity:0;animation:fadeIn 1s 2s forwards}
+.float-contact::before{content:'';width:1px;height:40px;background:var(--red)}
+@keyframes fadeIn{to{opacity:1}}
+
+/* MOBILE */
+@media(max-width:900px){
+  .about-grid{grid-template-columns:1fr}.hero-content{grid-template-columns:1fr;text-align:center}.hero-photo-wrap{order:-1;margin-top:4rem}.hero-stats{position:static;margin-top:3rem;justify-content:center}
+  .form-row{grid-template-columns:1fr}.cursor,.cursor-ring,.float-contact{display:none}
+  nav{padding:1rem 5%}.nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:white;flex-direction:column;padding:1.5rem 5%;gap:1.5rem;box-shadow:0 4px 20px rgba(0,0,0,0.1)}
+  .nav-links.open{display:flex}.nav-toggle{display:flex}
+  section{padding:4rem 6%}
+}
+@media(max-width:600px){.hero-name{font-size:2.8rem}.pub-card{flex-direction:column;gap:0.5rem}.pub-num{font-size:1.5rem}}
+</style>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="scroll-bar" id="scrollBar"></div>
+
+<nav id="navbar">
+  <div class="nav-logo">T.A</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#publications">Research</a></li>
+    <li><a href="#impact">Impact</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="float-contact">tabindaaftab98@gmail.com</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg">
+    <div class="hero-circle hero-circle-1"></div>
+    <div class="hero-circle hero-circle-2"></div>
+    <div class="hero-circle hero-circle-3"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-text">
+      <div class="hero-tag">✦ Karachi, Pakistan · Open to Opportunities</div>
+      <h1 class="hero-name">Tabinda<br><span>Aftab</span></h1>
+      <p class="hero-title">
+        <span id="typed-text"></span><br>
+        HR Manager · Career Services Lead · Gender Specialist · Women Empowerment Advocate
+      </p>
+      <div class="hero-ctas">
+        <a href="mailto:tabindaaftab98@gmail.com" class="btn-primary">Contact Me</a>
+        <a href="#experience" class="btn-outline">View Experience</a>
+        <a href="https://www.linkedin.com/in/tabindaaftab-439273312" target="_blank" class="btn-outline">LinkedIn ↗</a>
+      </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <img src="ChatGPT Image Jun 1, 2026, 11_39_49 PM.png" alt="Tabinda Aftab Hero Photo" class="hero-photo">
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat-item">
+      <div class="stat-num">6+</div>
+      <div class="stat-label">Years Active</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">12+</div>
+      <div class="stat-label">Organizations</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">5</div>
+      <div class="stat-label">Publications</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-image-wrap" data-reveal>
+      <img src="ChatGPT Image Jun 1, 2026, 11_39_59 PM.png" alt="Tabinda Aftab"
+           style="width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,0.12);">
+      <div class="about-badge">Karachi · Pakistan</div>
+    </div>
+    <div class="about-text" data-reveal>
+      <div class="section-label">About Me</div>
+      <h2 class="section-title">Passionate about<br><em>People & Purpose</em></h2>
+      <div class="section-line"></div>
+      <p>A committed gender specialist and HR professional with advanced expertise in humanitarian action, integrating feminist research with practice in educational justice, climate resilience, and women's empowerment.</p>
+      <p>Currently serving as HR Manager & Career Services Lead at YouExcel Training, I guide talent development, build industry partnerships, and connect professionals with AI-driven opportunities in Karachi's growing tech ecosystem.</p>
+      <p>With a Master's in Women & Gender Studies (3.5 CGPA) from the University of Karachi and over 6 years of cross-sector experience, I bring a unique blend of HR leadership, research acumen, and social advocacy.</p>
+      <div class="about-values">
+        <div class="value-chip">✦ Women Empowerment</div>
+        <div class="value-chip">✦ AI Industry Advocacy</div>
+        <div class="value-chip">✦ Career Development</div>
+        <div class="value-chip">✦ SDGs Champion</div>
+        <div class="value-chip">✦ Inclusive Leadership</div>
+        <div class="value-chip">✦ Community Impact</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-label">Career Journey</div>
+  <h2 class="section-title">Professional <em>Experience</em></h2>
+  <div class="section-line"></div>
+  <div class="timeline">
+
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-meta">
+        <span class="tl-org">YouExcel Training</span>
+        <span class="tl-date">May 2026 – Present</span>
+      </div>
+      <div class="tl-role">HR Manager & Career Services Lead</div>
+      <div class="tl-desc">Overseeing HR functions and leading career services in Karachi's AI-driven training sector. Building partnerships with companies to connect talent with opportunities, offering career counseling, and aligning services with emerging AI and technology trends to prepare future-ready professionals.</div>
+      <div class="tl-tags"><span class="tl-tag">HR Leadership</span><span class="tl-tag">Talent Development</span><span class="tl-tag">AI Industry</span><span class="tl-tag">Career Counseling</span></div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-meta">
+        <span class="tl-org">Aptech Pakistan</span>
+        <span class="tl-date">Apr 2024 – Mar 2026</span>
+      </div>
+      <div class="tl-role">Career Counselor & Social Media Manager</div>
+      <div class="tl-desc">Provided personalized IT career guidance to students while managing Aptech Learning's digital presence across Facebook, Instagram, and WhatsApp. Designed graphic posts using Canva and Adobe Photoshop, developed content calendars, and drove a 20% increase in followers through creative campaigns. Successfully increased enrollment rates through targeted marketing strategies.</div>
+      <div class="tl-tags"><span class="tl-tag">Career Counseling</span><span class="tl-tag">Social Media</span><span class="tl-tag">Graphic Design</span><span class="tl-tag">Marketing</span></div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-meta">
+        <span class="tl-org">Green Spark Youth Alliance</span>
+        <span class="tl-date">May 2025 – Jul 2025</span>
+      </div>
+      <div class="tl-role">Social Media Team & Research Fellow</div>
+      <div class="tl-desc">Led school-based climate education interventions resulting in a 63% increase in climate literacy among Karachi adolescents. Managed content creation, community building, and analytics while coordinating plantation drives and urban greening campaigns.</div>
+      <div class="tl-tags"><span class="tl-tag">Climate Education</span><span class="tl-tag">Content Creation</span><span class="tl-tag">Research</span></div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-meta">
+        <span class="tl-org">Leading Lady Empire</span>
+        <span class="tl-date">Apr 2025 – May 2025</span>
+      </div>
+      <div class="tl-role">Brand Ambassador & Research Intern</div>
+      <div class="tl-desc">Promoted women's empowerment in the tech industry through creative graphic design, influencer collaborations, and social media campaigns. Developed a virtual initiative to bridge the gender gap in tech, reaching and engaging global communities passionate about women's leadership.</div>
+      <div class="tl-tags"><span class="tl-tag">Women in Tech</span><span class="tl-tag">Brand Ambassador</span><span class="tl-tag">Research</span></div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-meta">
+        <span class="tl-org">Pakistan Tourism Development Corporation</span>
+        <span class="tl-date">Aug 2020 – Feb 2025</span>
+      </div>
+      <div class="tl-role">Seasonal Photographer</div>
+      <div class="tl-desc">Captured Pakistan's diverse landscapes, historical landmarks, and cultural festivals for PTDC promotional campaigns. Documented tourist destinations and contributed to marketing initiatives that increased domestic and international tourism interest.</div>
+      <div class="tl-tags"><span class="tl-tag">Photography</span><span class="tl-tag">Visual Storytelling</span><span class="tl-tag">Tourism</span></div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-meta">
+        <span class="tl-org">D Raju's Knowledge Station</span>
+        <span class="tl-date">Nov 2023 – May 2024</span>
+      </div>
+      <div class="tl-role">Front Desk & Administrative Officer</div>
+      <div class="tl-desc">Managed student records, fee documentation, and administrative operations. Coordinated events, facilitated public interactions, and supported smooth operations of the printing press department. Implemented streamlined record-keeping systems that enhanced efficiency.</div>
+      <div class="tl-tags"><span class="tl-tag">Administration</span><span class="tl-tag">Student Services</span><span class="tl-tag">Event Coordination</span></div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-meta">
+        <span class="tl-org">Park House Grammar School</span>
+        <span class="tl-date">Mar 2023 – May 2023</span>
+      </div>
+      <div class="tl-role">Montessori Teacher</div>
+      <div class="tl-desc">Created nurturing early childhood learning environments, designed thematic boards, and integrated students' real-world observations into classroom lessons to make learning relatable and inclusive.</div>
+      <div class="tl-tags"><span class="tl-tag">Early Childhood Education</span><span class="tl-tag">Curriculum Design</span></div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-meta">
+        <span class="tl-org">University of Karachi</span>
+        <span class="tl-date">Jan 2020 – Dec 2023</span>
+      </div>
+      <div class="tl-role">Student Volunteer – Women & Gender Studies</div>
+      <div class="tl-desc">Assisted in organizing seminars, workshops, and events promoting gender studies and social justice. Collaborated with faculty on research initiatives and engaged students in gender-related dialogue and advocacy.</div>
+      <div class="tl-tags"><span class="tl-tag">Volunteering</span><span class="tl-tag">Gender Studies</span><span class="tl-tag">Research</span></div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-meta">
+        <span class="tl-org">Private Schools</span>
+        <span class="tl-date">Jul 2019 – Feb 2023</span>
+      </div>
+      <div class="tl-role">English Secondary School Teacher</div>
+      <div class="tl-desc">Taught English language and literature with focus on critical thinking and creativity. Maintained strong parent-teacher communication and promoted fairness by ensuring every student was guided equally.</div>
+      <div class="tl-tags"><span class="tl-tag">Teaching</span><span class="tl-tag">English Language</span><span class="tl-tag">Education</span></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-label">Expertise</div>
+  <h2 class="section-title">Skills & <em>Competencies</em></h2>
+  <div class="section-line"></div>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <div class="skill-card-title">HR & Career Services</div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Talent Development</span><span>95%</span></div><div class="skill-bar"><div class="skill-fill" data-width="95"></div></div></div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Career Counseling</span><span>92%</span></div><div class="skill-bar"><div class="skill-fill" data-width="92"></div></div></div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Recruitment Support</span><span>85%</span></div><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>HR Leadership</span><span>88%</span></div><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card-title">Social Media & Marketing</div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Social Media Management</span><span>90%</span></div><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Content Creation</span><span>88%</span></div><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Canva / Photoshop</span><span>85%</span></div><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Digital Marketing</span><span>80%</span></div><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div></div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card-title">Research & Analysis</div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Feminist Research</span><span>92%</span></div><div class="skill-bar"><div class="skill-fill" data-width="92"></div></div></div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Qualitative Methods</span><span>88%</span></div><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>SPSS / Data Analysis</span><span>75%</span></div><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div></div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Policy Analysis</span><span>82%</span></div><div class="skill-bar"><div class="skill-fill" data-width="82"></div></div></div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card-title">Leadership & Management</div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Project Management</span><span>85%</span></div><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Event Coordination</span><span>88%</span></div><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Community Engagement</span><span>90%</span></div><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Cross-cultural Communication</span><span>87%</span></div><div class="skill-bar"><div class="skill-fill" data-width="87"></div></div></div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card-title">Technical Skills</div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Microsoft Office Suite</span><span>90%</span></div><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>GIS Spatial Mapping</span><span>70%</span></div><div class="skill-bar"><div class="skill-fill" data-width="70"></div></div></div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Video Editing</span><span>75%</span></div><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div></div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Photography</span><span>88%</span></div><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-card-title">Teaching & Training</div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Curriculum Design</span><span>85%</span></div><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Workshop Facilitation</span><span>90%</span></div><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Student-Centered Pedagogy</span><span>88%</span></div><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+      <div class="skill-bar-wrap"><div class="skill-name"><span>Educational Advocacy</span><span>92%</span></div><div class="skill-bar"><div class="skill-fill" data-width="92"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-label">Academic Background</div>
+  <h2 class="section-title">Education & <em>Training</em></h2>
+  <div class="section-line"></div>
+  <div class="edu-grid">
+    <div class="edu-card">
+      <div class="edu-year">2023 – 2024</div>
+      <div class="edu-degree">Master's in Women & Gender Studies</div>
+      <div class="edu-inst">University of Karachi, Pakistan</div>
+      <span class="edu-cgpa">CGPA: 3.5</span>
+      <div class="edu-courses">
+        <div class="edu-courses-title">Key Courses</div>
+        <ul class="course-list">
+          <li>Women in Law</li><li>Feminist Theory</li><li>Women Psychology</li>
+          <li>Women and Media</li><li>Violence Against Women</li><li>Women in Entrepreneurship</li>
+        </ul>
+      </div>
+      <p style="font-size:0.8rem;color:var(--muted);margin-top:1rem"><strong>Thesis:</strong> Breaking Barriers: Addressing Gender Inequality in Education for Women in Pakistan</p>
+    </div>
+    <div class="edu-card">
+      <div class="edu-year">2020 – 2022</div>
+      <div class="edu-degree">Bachelor's in Women & Gender Studies</div>
+      <div class="edu-inst">University of Karachi, Pakistan</div>
+      <span class="edu-cgpa">CGPA: 3.49</span>
+      <div class="edu-courses">
+        <div class="edu-courses-title">Key Courses</div>
+        <ul class="course-list">
+          <li>Gender & Development</li><li>Research Methods</li><li>Women and Health</li>
+          <li>Women and Environment</li><li>Educational Leadership</li><li>Human Behavior</li>
+        </ul>
+      </div>
+    </div>
+    <div class="edu-card">
+      <div class="edu-year">2019 – 2020</div>
+      <div class="edu-degree">AI in Certificate of Information Technology</div>
+      <div class="edu-inst">Dow University of Health Sciences</div>
+      <div class="edu-courses">
+        <div class="edu-courses-title">Competencies Gained</div>
+        <ul class="course-list">
+          <li>Microsoft Office Suite</li><li>AI Tools</li><li>Data Analysis</li>
+          <li>Digital Design</li><li>Ethical AI</li>
+        </ul>
+      </div>
+    </div>
+    <div class="edu-card">
+      <div class="edu-year">2020</div>
+      <div class="edu-degree">Digital Marketing</div>
+      <div class="edu-inst">Web Do Solutions</div>
+      <div class="edu-courses">
+        <div class="edu-courses-title">Competencies Gained</div>
+        <ul class="course-list">
+          <li>SEO Optimization</li><li>PPC Advertising</li><li>Email Campaigns</li>
+          <li>Analytics</li><li>Audience Targeting</li><li>AI Analytics</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PUBLICATIONS -->
+<section id="publications">
+  <div class="section-label">Research & Writing</div>
+  <h2 class="section-title">Publications & <em>Research</em></h2>
+  <div class="section-line"></div>
+  <div class="pub-list">
+    <div class="pub-card">
+      <div class="pub-num">01</div>
+      <div class="pub-content">
+        <div class="pub-year">2025 · ISRRA Journal</div>
+        <div class="pub-title">Street Intelligence vs. Formal Education: A Comparative Analysis</div>
+        <div class="pub-desc">Interrogates the conventional hierarchy between formal education and experiential knowledge, arguing that street intelligence rooted in resilience, empathy, and adaptability offers equally vital tools for navigating complex social realities. Calls for a more inclusive understanding of intelligence that values lived experience alongside academic credentials.</div>
+      </div>
+    </div>
+    <div class="pub-card">
+      <div class="pub-num">02</div>
+      <div class="pub-content">
+        <div class="pub-year">2025 · South Asia, Karachi</div>
+        <div class="pub-title">Barriers to Women's Mobility</div>
+        <div class="pub-desc">Investigates systemic and infrastructural challenges restricting women's mobility in Karachi. Drawing from participatory fieldwork and spatial analysis, reveals how gendered urban design, unsafe public transport, and socio-cultural norms limit women's freedom of movement. Calls for inclusive urban planning and policy reforms.</div>
+      </div>
+    </div>
+    <div class="pub-card">
+      <div class="pub-num">03</div>
+      <div class="pub-content">
+        <div class="pub-year">2024 · Academia.edu · Pages 1–150</div>
+        <div class="pub-title">Breaking Barriers: Addressing Gender Inequality in Education for Women in Pakistan</div>
+        <div class="pub-desc">Comprehensive thesis examining educational disparities faced by women in Pakistan. Through qualitative interviews, statistical modeling, and policy analysis, unpacks how financial hardship, cultural expectations, and institutional neglect perpetuate gender gaps. Offers actionable recommendations for inclusive curriculum design and scholarship programs.</div>
+      </div>
+    </div>
+    <div class="pub-card">
+      <div class="pub-num">04</div>
+      <div class="pub-content">
+        <div class="pub-year">2021 · South Asia</div>
+        <div class="pub-title">Feminism for All</div>
+        <div class="pub-desc">Champions a pluralistic and intersectional approach to feminism, emphasizing its relevance across class, ethnicity, and geography. Documents collaborative efforts with grassroots organizations to amplify underrepresented voices, bridging academic theory with lived experiences and contributing to regional feminist solidarity.</div>
+      </div>
+    </div>
+    <div class="pub-card">
+      <div class="pub-num">05</div>
+      <div class="pub-content">
+        <div class="pub-year">2021 · The Financial Daily, Page 5</div>
+        <div class="pub-title">Feminism and the Pursuit of the Society</div>
+        <div class="pub-desc">Explores the transformative potential of feminist thought in reshaping societal structures. Delves into how feminist movements have historically challenged patriarchal norms and catalyzed progress in legal, economic, and cultural spheres through case studies and narrative analysis.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AWARDS -->
+<section id="awards">
+  <div class="section-label">Recognition</div>
+  <h2 class="section-title">Awards & <em>Achievements</em></h2>
+  <div class="section-line"></div>
+  <div class="awards-grid">
+    <div class="award-card">
+      <div class="award-icon">🏆</div>
+      <div class="award-title">Cash Prize Winner</div>
+      <div class="award-org">Aptech Digital Innovation Competition · Jan 2025</div>
+    </div>
+    <div class="award-card">
+      <div class="award-icon">📄</div>
+      <div class="award-title">Peer-Reviewed Publication</div>
+      <div class="award-org">ISRRA Journal · Street Intelligence vs Formal Education · Aug 2023</div>
+    </div>
+    <div class="award-card">
+      <div class="award-icon">🎓</div>
+      <div class="award-title">Lead Facilitator</div>
+      <div class="award-org">Climate Education & Health Equity Workshop · Jun 2023</div>
+    </div>
+    <div class="award-card">
+      <div class="award-icon">✦</div>
+      <div class="award-title">Curriculum Design Recognition</div>
+      <div class="award-org">Inclusive Pedagogy for Marginalized Learners · Apr 2023</div>
+    </div>
+    <div class="award-card">
+      <div class="award-icon">🎤</div>
+      <div class="award-title">Panel Speaker</div>
+      <div class="award-org">International Women's Day Symposium, University of Karachi · Mar 2022</div>
+    </div>
+    <div class="award-card">
+      <div class="award-icon">🤝</div>
+      <div class="award-title">Media Partner</div>
+      <div class="award-org">Hult Prize · University of Karachi · May 2022</div>
+    </div>
+    <div class="award-card">
+      <div class="award-icon">💼</div>
+      <div class="award-title">Project Management & Fundraising</div>
+      <div class="award-org">Lodhran Pilot Project · Mar 2022</div>
+    </div>
+    <div class="award-card">
+      <div class="award-icon">👑</div>
+      <div class="award-title">Leading Lady Empire Ambassador</div>
+      <div class="award-org">Women in Tech Leadership Recognition</div>
+    </div>
+  </div>
+</section>
+
+<!-- LANGUAGES -->
+<section id="languages">
+  <div class="section-label">Communication</div>
+  <h2 class="section-title">Language <em>Proficiency</em></h2>
+  <div class="section-line"></div>
+  <div class="lang-grid">
+    <div class="lang-item">
+      <div class="lang-circle">
+        <svg width="100" height="100" viewBox="0 0 100 100">
+          <circle class="bg" cx="50" cy="50" r="45" stroke-width="5"/>
+          <circle class="fill" cx="50" cy="50" r="45" stroke-width="5" data-offset="0"/>
+        </svg>
+        <div class="lang-percent">100%</div>
+      </div>
+      <div class="lang-name">Urdu</div>
+      <div class="lang-level">Native / Mother Tongue</div>
+    </div>
+    <div class="lang-item">
+      <div class="lang-circle">
+        <svg width="100" height="100" viewBox="0 0 100 100">
+          <circle class="bg" cx="50" cy="50" r="45" stroke-width="5"/>
+          <circle class="fill" cx="50" cy="50" r="45" stroke-width="5" data-offset="57"/>
+        </svg>
+        <div class="lang-percent">B2</div>
+      </div>
+      <div class="lang-name">English</div>
+      <div class="lang-level">Full Professional</div>
+    </div>
+    <div class="lang-item">
+      <div class="lang-circle">
+        <svg width="100" height="100" viewBox="0 0 100 100">
+          <circle class="bg" cx="50" cy="50" r="45" stroke-width="5"/>
+          <circle class="fill" cx="50" cy="50" r="45" stroke-width="5" data-offset="170"/>
+        </svg>
+        <div class="lang-percent">A2</div>
+      </div>
+      <div class="lang-name">French</div>
+      <div class="lang-level">Professional Working</div>
+    </div>
+    <div class="lang-item">
+      <div class="lang-circle">
+        <svg width="100" height="100" viewBox="0 0 100 100">
+          <circle class="bg" cx="50" cy="50" r="45" stroke-width="5"/>
+          <circle class="fill" cx="50" cy="50" r="45" stroke-width="5" data-offset="227"/>
+        </svg>
+        <div class="lang-percent">A1</div>
+      </div>
+      <div class="lang-name">German</div>
+      <div class="lang-level">Elementary</div>
+    </div>
+  </div>
+</section>
+
+<!-- INTERNATIONAL -->
+<section id="international" style="background:var(--soft)">
+  <div class="section-label">Global Collaboration</div>
+  <h2 class="section-title">International <em>Engagements</em></h2>
+  <div class="section-line"></div>
+  <div class="intl-grid">
+    <div class="intl-card">
+      <div class="intl-date">Aug 2025 · Estonia (Online)</div>
+      <div class="intl-title">Panel Discussion — Tallinn University · Feminist Urbanism & Migrant Entrepreneurial Identities</div>
+      <div class="intl-country">Addressed gendered barriers and advocated for feminist urban planning</div>
+    </div>
+    <div class="intl-card">
+      <div class="intl-date">Jun 2025 · France (Online)</div>
+      <div class="intl-title">Presentation — Université Paris-Saclay · Sport, Leisure & Event Management</div>
+      <div class="intl-country">Advocated for women's media visibility in sports and leadership</div>
+    </div>
+    <div class="intl-card">
+      <div class="intl-date">May 2025 · Australia (Online)</div>
+      <div class="intl-title">Research Dialogue — Katarzyna Syta Urban Healer, Sydney</div>
+      <div class="intl-country">Interdisciplinary dialogue on education, health, and architecture systems</div>
+    </div>
+    <div class="intl-card">
+      <div class="intl-date">Apr 2025 · United States (Online)</div>
+      <div class="intl-title">UN Women–UNICEF Side Event · Transforming Urban Care Systems</div>
+      <div class="intl-country">Contributed feminist urbanism insights to global policy dialogue</div>
+    </div>
+    <div class="intl-card">
+      <div class="intl-date">Feb 2025 · Japan (Online)</div>
+      <div class="intl-title">Academic Exchange — VISHU.CO Japan · Gender Equity & Sustainability</div>
+      <div class="intl-country">Cross-cultural dialogue on women's empowerment and governance</div>
+    </div>
+    <div class="intl-card">
+      <div class="intl-date">2021 · Pakistan</div>
+      <div class="intl-title">UN Women Conference · Violence Against Women Seminar</div>
+      <div class="intl-country">Volunteered in awareness seminar addressing gender-based violence</div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section id="impact">
+  <div class="section-label">Measurable Impact</div>
+  <h2 class="section-title">Professional <em>Statistics</em></h2>
+  <div class="section-line"></div>
+  <div class="impact-grid">
+    <div class="impact-card">
+      <div class="counter" data-target="6">0</div>
+      <div class="counter-label">Years of Experience</div>
+    </div>
+    <div class="impact-card">
+      <div class="counter" data-target="12">0</div>
+      <div class="counter-label">Organizations</div>
+    </div>
+    <div class="impact-card">
+      <div class="counter" data-target="5">0</div>
+      <div class="counter-label">Publications</div>
+    </div>
+    <div class="impact-card">
+      <div class="counter" data-target="500000" data-suffix="K+">0</div>
+      <div class="counter-label">Women Reached Globally</div>
+    </div>
+    <div class="impact-card">
+      <div class="counter" data-target="50">0</div>
+      <div class="counter-label">Workshops Hosted</div>
+    </div>
+    <div class="impact-card">
+      <div class="counter" data-target="4">0</div>
+      <div class="counter-label">Languages</div>
+    </div>
+    <div class="impact-card">
+      <div class="counter" data-target="63">0</div>
+      <div class="counter-label">% Climate Literacy Increase</div>
+    </div>
+    <div class="impact-card">
+      <div class="counter" data-target="5">0</div>
+      <div class="counter-label">International Collaborations</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-label">Get In Touch</div>
+  <h2 class="section-title">Let's <em>Connect</em></h2>
+  <div class="section-line" style="background:rgba(255,255,255,0.3);margin-left:auto;margin-right:auto"></div>
+  <div class="contact-grid">
+    <div class="contact-item">
+      <div class="contact-icon">✉</div>
+      <div class="contact-label">Email</div>
+      <div class="contact-value"><a href="mailto:tabindaaftab98@gmail.com">tabindaaftab98@gmail.com</a></div>
+    </div>
+    <div class="contact-item">
+      <div class="contact-icon">💼</div>
+      <div class="contact-label">LinkedIn</div>
+      <div class="contact-value"><a href="https://www.linkedin.com/in/tabindaaftab-439273312" target="_blank">linkedin.com/in/tabindaaftab</a></div>
+    </div>
+    <div class="contact-item">
+      <div class="contact-icon">📍</div>
+      <div class="contact-label">Location</div>
+      <div class="contact-value">Karachi, Sindh, Pakistan</div>
+    </div>
+    <div class="contact-item">
+      <div class="contact-icon">📞</div>
+      <div class="contact-label">Phone</div>
+      <div class="contact-value"><a href="tel:+923304500068">+92 330 4500068</a></div>
+    </div>
+  </div>
+  <div class="contact-form">
+    <div class="form-row">
+      <div class="form-group"><label>Your Name</label><input type="text" placeholder="Full Name"></div>
+      <div class="form-group"><label>Email Address</label><input type="email" placeholder="your@email.com"></div>
+    </div>
+    <div class="form-group"><label>Subject</label><input type="text" placeholder="How can we collaborate?"></div>
+    <div class="form-group"><label>Message</label><textarea rows="5" placeholder="Tell me about your project or opportunity..."></textarea></div>
+    <button class="btn-white" onclick="alert('Thank you! Please email me directly at tabindaaftab98@gmail.com')">Send Message</button>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 Tabinda Aftab · HR & Career Services Lead · Karachi, Pakistan</p>
+  <p style="margin-top:0.5rem">Built with ♥ · <a href="mailto:tabindaaftab98@gmail.com">tabindaaftab98@gmail.com</a></p>
+</footer>
+
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+
+<script>
+// CURSOR
+const cursor=document.getElementById('cursor');
+const ring=document.getElementById('cursorRing');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cursor.style.left=mx+'px';cursor.style.top=my+'px'});
+function animRing(){rx+=(mx-rx)*0.12;ry+=(my-ry)*0.12;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(animRing)}
+animRing();
+document.querySelectorAll('a,button,.skill-card,.tl-item,.pub-card,.award-card,.intl-card').forEach(el=>{
+  el.addEventListener('mouseenter',()=>{ring.style.transform='translate(-50%,-50%) scale(1.8)';ring.style.opacity='0.8'});
+  el.addEventListener('mouseleave',()=>{ring.style.transform='translate(-50%,-50%) scale(1)';ring.style.opacity='0.5'});
+});
+
+// SCROLL BAR
+const scrollBar=document.getElementById('scrollBar');
+window.addEventListener('scroll',()=>{
+  const pct=(window.scrollY/(document.body.scrollHeight-window.innerHeight))*100;
+  scrollBar.style.width=pct+'%';
+  document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>60);
+  document.getElementById('backTop').classList.toggle('show',window.scrollY>400);
+});
+
+// NAV TOGGLE
+document.getElementById('navToggle').addEventListener('click',()=>{
+  document.getElementById('navLinks').classList.toggle('open');
+});
+
+// TYPED TEXT
+const phrases=['HR Manager & Career Services Lead','Gender Specialist & Researcher','Women Empowerment Advocate','Social Media Strategist','AI Industry Supporter'];
+let pi=0,ci=0,deleting=false;
+function type(){
+  const phrase=phrases[pi];
+  const el=document.getElementById('typed-text');
+  if(!deleting){el.textContent=phrase.slice(0,ci+1);ci++;if(ci===phrase.length){deleting=true;setTimeout(type,2000);return}}
+  else{el.textContent=phrase.slice(0,ci-1);ci--;if(ci===0){deleting=false;pi=(pi+1)%phrases.length;setTimeout(type,400);return}}
+  setTimeout(type,deleting?60:90);
+}
+type();
+
+// INTERSECTION OBSERVER
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.classList.add('visible');
+      // skill bars
+      e.target.querySelectorAll('.skill-fill').forEach(b=>{b.style.width=b.dataset.width+'%'});
+      // language circles
+      e.target.querySelectorAll('.fill').forEach(c=>{
+        const offset=parseFloat(c.dataset.offset);
+        c.style.strokeDashoffset=offset;
+      });
+      // counters
+      e.target.querySelectorAll('.counter').forEach(c=>{
+        const target=parseInt(c.dataset.target);
+        const suffix=c.dataset.suffix||'';
+        let current=0;
+        const step=target/60;
+        const tick=setInterval(()=>{
+          current=Math.min(current+step,target);
+          c.textContent=target>=1000?'500K+':Math.floor(current)+(suffix||'+');
+          if(current>=target)clearInterval(tick);
+        },25);
+      });
+    }
+  });
+},{threshold:0.15});
+
+document.querySelectorAll('.tl-item,.skill-card,.edu-card,.pub-card,.award-card,.lang-item,.impact-card,.intl-card,[data-reveal]').forEach(el=>obs.observe(el));
+
+// Skill bars on scroll
+const skillObs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.querySelectorAll('.skill-fill').forEach(b=>{b.style.width=b.dataset.width+'%'});
+    }
+  });
+},{threshold:0.2});
+document.querySelectorAll('.skill-card').forEach(c=>skillObs.observe(c));
+
+// Lang circles on scroll
+const langObs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.querySelector('.fill').style.strokeDashoffset=e.target.querySelector('.fill').dataset.offset;
+    }
+  });
+},{threshold:0.5});
+document.querySelectorAll('.lang-item').forEach(l=>langObs.observe(l));
+
+// Smooth scroll for nav
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    e.preventDefault();
+    const t=document.querySelector(a.getAttribute('href'));
+    if(t)t.scrollIntoView({behavior:'smooth',block:'start'});
+    document.getElementById('navLinks').classList.remove('open');
+  });
+});
+</script>
+</body>
+</html>
